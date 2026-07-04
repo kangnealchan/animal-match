@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>사천성</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="start-screen">
+    <div id="start-box">
+      <div class="logo">🐾 사천성</div>
+      <div class="sub">같은 동물을 연결하여 모두 지워라!</div>
+      <table class="level-table">
+        <thead><tr><th>레벨</th><th>중력</th><th>제한 시간</th></tr></thead>
+        <tbody>
+          <tr><td>1 – 2</td><td>없음</td><td>180 / 160 초</td></tr>
+          <tr><td>3 – 4</td><td>↑ 상하 분리 ↓</td><td>150 / 140 초</td></tr>
+          <tr><td>5</td><td>↑ 전체 위로</td><td>130 초</td></tr>
+          <tr><td>6</td><td>↓ 전체 아래로</td><td>120 초</td></tr>
+          <tr><td>7</td><td>← 전체 왼쪽</td><td>110 초</td></tr>
+          <tr><td>8</td><td>→ 전체 오른쪽</td><td>100 초</td></tr>
+          <tr><td>9</td><td>✦ 중앙 집중</td><td>90 초</td></tr>
+        </tbody>
+      </table>
+      <div class="tile-info">타일: 14×10 보드 · 30종 동물 · 140장</div>
+      <button id="start-btn">▶ 게임 시작</button>
+    </div>
+  </div>
+
+  <div id="game-screen" class="hidden">
+    <div id="timer-track"><div id="timer-bar"></div></div>
+
+    <div id="header">
+      <div class="h-left">
+        <span id="level-el">LEVEL 1 / 9</span>
+        <span id="gravity-el">GRAVITY: —</span>
+      </div>
+      <div class="h-right">
+        <span id="pairs-el">PAIRS: 70</span>
+        <span id="score-el">SCORE: 0</span>
+        <button id="pause-btn">⏸ PAUSE</button>
+      </div>
+    </div>
+
+    <div id="board-wrapper">
+      <div id="board"></div>
+      <div id="shuffle-notice" class="hidden">🔀 AUTO SHUFFLE!</div>
+    </div>
+  </div>
+
+  <div id="pause-overlay" class="fulloverlay hidden">
+    <div class="overlay-box">
+      <div class="ov-title">⏸ PAUSED</div>
+      <button id="resume-btn">▶ 계속하기</button>
+      <button id="quit-btn">↺ 처음부터</button>
+    </div>
+  </div>
+
+  <div id="msg-overlay" class="fulloverlay hidden">
+    <div class="overlay-box">
+      <div id="msg-title"></div>
+      <div id="msg-body"></div>
+      <div id="msg-score"></div>
+      <button id="msg-btn"></button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
